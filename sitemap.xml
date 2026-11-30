@@ -1,0 +1,454 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://hus-bikes.com/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/motocykle/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/o-hus/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/o-hus/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/o-hus/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/o-hus/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/o-hus/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/o-hus/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/o-hus/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/o-hus/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/o-hus/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/o-hus/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/o-hus/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/kontakt/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/kontakt/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/kontakt/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/polityka-prywatnosci/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/polityka-prywatnosci/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/polityka-prywatnosci/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/motocykle/hus-v2-pro/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/motocykle/hus-v2-pro/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/motocykle/hus-v2-pro/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/motocykle/hus-v2-pro/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/motocykle/hus-v2-pro/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2-pro/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2-pro/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/motocykle/hus-v2/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/motocykle/hus-v2/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/motocykle/hus-v2/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/motocykle/hus-v2/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/motocykle/hus-v2/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-v2/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-v2/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/motocykle/hus-epro-v1-16/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/motocykle/hus-epro-v1-16/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/motocykle/hus-epro-v1-16/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-16/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-16/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/motocykle/hus-epro-v1-12/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/en/motocykle/hus-epro-v1-12/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/de/motocykle/hus-epro-v1-12/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+  </url>
+  <url>
+    <loc>https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/</loc>
+    <changefreq>weekly</changefreq>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://hus-bikes.com/en/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://hus-bikes.com/de/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://hus-bikes.com/fr/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="zh-CN" href="https://hus-bikes.com/zh/motocykle/hus-epro-v1-12/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://hus-bikes.com/motocykle/hus-epro-v1-12/"/>
+  </url>
+</urlset>

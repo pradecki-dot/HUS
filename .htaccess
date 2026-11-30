@@ -1,0 +1,52 @@
+# hus-bikes.com — Apache / OVH. Nie używać Netlify.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+AddDefaultCharset UTF-8
+AddType image/svg+xml .svg
+AddType image/webp .webp
+AddType font/woff2 .woff2
+
+# 301: www -> apex oraz http -> https
+# Ten sam, zweryfikowany 2026-11-30 na Apache za IPLB OVH, wzór jak na e-offroad.com:
+#   HTTP:  HTTPS=off, X-Forwarded-Proto=http
+#   HTTPS: HTTPS=on,  X-Forwarded-Proto=https
+# Oba warunki jednocześnie, żeby uniknąć pętli za proxy.
+# WYŁĄCZONE do czasu aktywnego certyfikatu SSL dla hus-bikes.com (stan 2026-11-30: brak SSL).
+# Po włączeniu SSL w OVH usuń znak # z 8 linii bloku mod_rewrite poniżej.
+#<IfModule mod_rewrite.c>
+#  RewriteEngine On
+#  RewriteCond %{HTTP_HOST} ^www\.hus\-bikes\.com$ [NC]
+#  RewriteRule ^ https://hus-bikes.com%{REQUEST_URI} [L,R=301,NE]
+#  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+#  RewriteCond %{HTTPS} off
+#  RewriteRule ^ https://hus-bikes.com%{REQUEST_URI} [L,R=301,NE]
+#</IfModule>
+
+# Nie pokazuj katalogu .git (wdrożenie Git OVH zostawia go w docroot)
+<IfModule mod_alias.c>
+  RedirectMatch 404 /\.git
+</IfModule>
+
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript text/javascript image/svg+xml application/xml text/xml text/plain application/ld+json font/woff2
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresDefault "access plus 1 week"
+  ExpiresByType text/html "access plus 0 seconds"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType font/woff2 "access plus 6 months"
+</IfModule>
+
+<IfModule mod_headers.c>
+  Header set X-Content-Type-Options "nosniff"
+  Header set Referrer-Policy "strict-origin-when-cross-origin"
+  <FilesMatch "\.(html)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
